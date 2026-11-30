@@ -781,35 +781,6 @@
     "selos": []
   },
   {
-    "id": "v050",
-    "cargo": "Coordenador(a) de Projetos - Engenharia Civil",
-    "empresa": "Otus Engenharia",
-    "cidade": "Remoto",
-    "pais": "Brasil",
-    "lat": null,
-    "lon": null,
-    "senioridade": "Pleno",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai coordenar projetos de média complexidade com autonomia, em dupla com um compatibilizador, conduzindo a compatibilização entre disciplinas, as reuniões com clientes e projetistas e a gestão de cronogramas e fases. A vaga é em home office, com metodologia BIM, bônus por desempenho e plano de carreira atrelado a avaliação.",
-    "requisitos": [
-      "Superior completo em Arquitetura, Engenharia Civil, técnico em edificações ou áreas correlatas",
-      "Entre 4 e 6 anos de experiência em projetos, com vivência em coordenação ou compatibilização",
-      "Solibri ou semelhantes (nível intermediário)",
-      "Gestão de cronogramas e repactuação de prazos",
-      "Conhecimento intermediário de Arquitetura, Estrutura, Elétrica, Hidrossanitário e Preventivo"
-    ],
-    "fonte": "gupy-empresa:otusengenharia",
-    "url": "https://otusengenharia.gupy.io/jobs/12880054?jobBoardSource=gupy_public_page",
-    "prazo": "2027-01-11",
-    "publicado": "2026-11-30",
-    "destaque": "Coordenação BIM multidisciplinar em home office, com uma semana presencial por trimestre em Florianópolis.",
-    "selos": [
-      "Inovação",
-      "Remoto"
-    ]
-  },
-  {
     "id": "v051",
     "cargo": "Principal Product Manager, Civil & Infrastructure",
     "empresa": "Procore",
