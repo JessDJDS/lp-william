@@ -792,6 +792,19 @@ montarArquivo();
 montarAnalytics();
 
 // Só isso aqui de fato precisa de VAGAS.
+/* "Atualizado em": a data da publicação mais recente no mural (campo
+   `publicado` do vagas.json, gravado pela rotina de segunda). Antes era
+   texto fixo no HTML e ficou parado em 09.08.2026. */
+function mostrarAtualizacao(vagas){
+  const el = document.getElementById("rev-data");
+  if(!el) return;
+  const datas = vagas.map(v => v.publicado).filter(d => /^\d{4}-\d{2}-\d{2}/.test(d || "")).sort();
+  if(!datas.length) return;
+  const [a, m, d] = datas[datas.length - 1].slice(0, 10).split("-");
+  el.textContent = `Atualizado em ${d}.${m}.${a}`;
+  el.hidden = false;
+}
+
 function iniciarVagas(){
   montarFiltros();
   renderPainel();
@@ -807,6 +820,7 @@ fetch("vagas.json")
   .then(data => {
     // vaga com prazo vencido nunca aparece, mesmo que o verificador diário
     // (GitHub Actions, que costuma atrasar horas) ainda não a tenha tirado
+    mostrarAtualizacao(data);
     VAGAS = data.filter(v => { const d = diasRestantes(v.prazo); return d === null || d >= 0; });
     vagaAtiva = VAGAS[0] ? VAGAS[0].id : null;
     // link direto para uma vaga (newsletter, compartilhamento): #vaga-v010
