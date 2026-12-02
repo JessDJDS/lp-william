@@ -605,5 +605,130 @@
         "Remoto"
       ]
     }
+  },
+  {
+    "removida_em": "2026-12-02",
+    "motivo": "inscrições encerradas em 2026-12-01",
+    "vaga": {
+      "id": "v028",
+      "cargo": "Engenheiro(a) de Planejamento",
+      "empresa": "Opus Construtech",
+      "cidade": "Itagibá",
+      "pais": "Brasil",
+      "lat": -14.2836,
+      "lon": -39.8428,
+      "senioridade": null,
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai elaborar e controlar cronogramas físico-financeiros, definir caminhos críticos e acompanhar o avanço e a produtividade dos projetos, junto com as equipes de Engenharia, Suprimentos e Produção. É uma chance de aplicar planejamento de obras na construção modular, numa empresa que usa automação e robótica para construir.",
+      "requisitos": [
+        "Engenharia Civil, de Produção ou áreas correlatas",
+        "Experiência em planejamento e controle de obras",
+        "MS Project e Excel avançado",
+        "Cronogramas, curva S e indicadores de desempenho",
+        "Análise de produtividade"
+      ],
+      "fonte": "gupy",
+      "url": "https://opusconstrutech.gupy.io/job/eyJqb2JJZCI6MTI4NDUyMjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-01",
+      "publicado": "2026-11-16",
+      "destaque": "Planejamento de obras numa construtech de construção modular que usa automação e robótica avançada.",
+      "selos": [
+        "★ Escolha do Will",
+        "Inovação"
+      ]
+    }
+  },
+  {
+    "removida_em": "2026-12-02",
+    "motivo": "inscrições encerradas em 2026-11-30",
+    "vaga": {
+      "id": "v030",
+      "cargo": "Analista de Planejamento de Obras Jr. | Botucatu",
+      "empresa": "BRN Construtora",
+      "cidade": "Botucatu",
+      "pais": "Brasil",
+      "lat": -22.8858,
+      "lon": -48.445,
+      "senioridade": "Júnior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "A pessoa vai elaborar e replanejar cronogramas de obras, conferir quantitativos e produção física e apropriar custos conforme a EAP do orçamento, com acompanhamento semanal na plataforma Prevision. É uma boa porta de entrada em planejamento e controle de custos em uma construtora em expansão e certificada GPTW.",
+      "requisitos": [
+        "Ensino superior cursando em Engenharia Civil",
+        "Conhecimento em Pacote Office",
+        "Desejável experiência na área"
+      ],
+      "fonte": "gupy",
+      "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTE1MjU4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-11-30",
+      "publicado": "2026-11-16",
+      "selos": [
+        "Inovação"
+      ],
+      "destaque": "Planejamento completo de obra ainda na graduação: cronograma, EAP, curva ABC e controle de produção pela plataforma Prevision."
+    }
+  },
+  {
+    "removida_em": "2026-12-02",
+    "motivo": "inscrições encerradas em 2026-12-01",
+    "vaga": {
+      "id": "v031",
+      "cargo": "Banco de Talentos - Processos e Lean Construction | São Paulo/SP",
+      "empresa": "Cyrela",
+      "cidade": "São Paulo",
+      "pais": "Brasil",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "senioridade": null,
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai conduzir a implantação de Lean Construction nas obras e nas áreas de apoio da Cyrela, com diagnósticos baseados em dados, workshops e treinamentos para equipes multidisciplinares. É uma chance de atuar com gestão e melhoria de processos em uma das maiores incorporadoras do país, com atuação entre a Av. Paulista e os canteiros.",
+      "requisitos": [
+        "Ensino superior completo em Engenharia Civil ou de Produção",
+        "Conhecimento em Lean Construction e metodologias de gestão",
+        "Conhecimento em gerenciamento de projetos",
+        "Domínio de Excel e PowerPoint",
+        "Disponibilidade para atuar em diferentes locais em São Paulo"
+      ],
+      "fonte": "gupy",
+      "url": "https://cyrela.gupy.io/job/eyJqb2JJZCI6MTI0NTkxMjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-01",
+      "publicado": "2026-11-16",
+      "selos": [
+        "Inovação"
+      ],
+      "destaque": "Implantar Lean Construction em obras e backoffice de uma das maiores incorporadoras do Brasil, com PLR."
+    }
+  },
+  {
+    "removida_em": "2026-12-02",
+    "motivo": "inscrições encerradas em 2026-12-01",
+    "vaga": {
+      "id": "v037",
+      "cargo": "Pessoa Engenheira de Projetos (Civil)",
+      "empresa": "Timenow",
+      "cidade": "Juruti",
+      "pais": "Brasil",
+      "lat": -2.1525,
+      "lon": -56.0922,
+      "senioridade": "Sênior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Coordenar projetos de engenharia civil de barragens de rejeitos, drenagem, contenções e estradas na mineração, garantindo prazos, escopo, custos e qualidade e integrando projetistas, construção e stakeholders. É uma oportunidade em consultoria de referência nacional, com atuação em projetos CapEx de grande porte e uso de ferramentas como Civil 3D, ArcGIS, BIM e Primavera P6.",
+      "requisitos": [
+        "Ensino superior completo em Engenharia Civil",
+        "Experiência consolidada em gestão de projetos de capital (CapEx) em ambiente industrial",
+        "Conhecimento avançado em metodologias FEL e gestão de portfólio de projetos",
+        "Experiência em projetos de barragens de disposição de rejeitos",
+        "AutoCAD, Civil 3D e ArcGIS avançados; BIM intermediário"
+      ],
+      "fonte": "gupy",
+      "url": "https://time-now.gupy.io/job/eyJqb2JJZCI6MTI2NzA2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-01",
+      "publicado": "2026-11-16",
+      "selos": [],
+      "destaque": "Gestão de CapEx com metodologia FEL em barragens de rejeitos de mineração, numa consultoria de engenharia com mais de 2.500 pessoas."
+    }
   }
 ]
