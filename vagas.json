@@ -158,30 +158,6 @@
     "publicado": "2026-11-12"
   },
   {
-    "id": "v016",
-    "cargo": "Estagiário de Orçamento",
-    "empresa": "Rottas Construtora e Incorporadora",
-    "cidade": "Curitiba",
-    "pais": "Brasil",
-    "lat": -25.4284,
-    "lon": -49.2733,
-    "senioridade": "Estágio",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "No estágio, você ajuda a montar orçamentos, levantamentos quantitativos, cotações e estudos de viabilidade, e acompanha indicadores como o INCC. A vaga oferece contato direto com engenharia de custos em várias áreas da incorporadora, programa de desenvolvimento para estagiários e um bom pacote de benefícios.",
-    "destaque": "Visão ampla de custos na incorporadora, com cotações, estudos de viabilidade, acompanhamento do INCC e jornada de 6 horas.",
-    "selos": [],
-    "requisitos": [
-      "Cursando Engenharia Civil",
-      "Disponibilidade para estagiar no centro de Curitiba/PR",
-      "Disponibilidade para estagiar 6 horas diárias (8h30 às 15h30)"
-    ],
-    "fonte": "gupy-empresa:rottas",
-    "url": "https://rottas.gupy.io/jobs/12557731?jobBoardSource=gupy_public_page",
-    "prazo": "2026-12-31",
-    "publicado": "2026-11-12"
-  },
-  {
     "id": "v018",
     "cargo": "Pessoa Engenheira de Planejamento",
     "empresa": "Timenow",
@@ -745,7 +721,7 @@
     ],
     "fonte": "gupy",
     "url": "https://metodo.gupy.io/job/eyJqb2JJZCI6MTI5Mzg4MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2026-12-31",
+    "prazo": "2026-12-14",
     "publicado": "2026-11-30",
     "destaque": "Orçamento de obras com extração de quantitativos em Revit, em vaga remota afirmativa para PcD.",
     "selos": [
