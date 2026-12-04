@@ -54,35 +54,6 @@
     "publicado": "2026-11-12"
   },
   {
-    "id": "v010",
-    "cargo": "Analista de Planejamento de Obras Sênior",
-    "empresa": "Nova Rota do Oeste",
-    "cidade": "Cuiabá",
-    "pais": "Brasil",
-    "lat": -15.601,
-    "lon": -56.0974,
-    "senioridade": "Sênior",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai liderar tecnicamente o planejamento executivo das obras de adequação e implantação de uma concessão rodoviária, cuidando de EAP, caminho crítico, cronogramas físico-financeiros, diagramas tempo x caminho e reportes regulatórios à ANTT. A vaga também envolve implantar Lean Construction e Last Planner System e orientar analistas júnior e pleno, uma boa oportunidade para ser referência em planejamento de infraestrutura.",
-    "destaque": "Reportes regulatórios à ANTT, Last Planner System e orientação de analistas júnior e pleno numa concessão rodoviária.",
-    "selos": [
-      "★ Escolha do Will",
-      "Inovação"
-    ],
-    "requisitos": [
-      "Ensino superior completo em Engenharia Civil ou áreas correlatas",
-      "Domínio de MS Project e planejamento executivo (EAP, caminho crítico)",
-      "Conhecimento em diagramas de obras lineares e metodologias colaborativas",
-      "Conhecimento de PMBOK e das exigências regulatórias de concessões rodoviárias",
-      "CNH categoria B e disponibilidade para viagens"
-    ],
-    "fonte": "gupy",
-    "url": "https://rotadooeste.gupy.io/job/eyJqb2JJZCI6MTI3MzUyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2026-12-15",
-    "publicado": "2026-11-12"
-  },
-  {
     "id": "v011",
     "cargo": "Analista de Engenharia Júnior - Orçamentos",
     "empresa": "Construtora Tenda",
@@ -625,29 +596,6 @@
     "selos": []
   },
   {
-    "id": "v049",
-    "cargo": "Engenheiro Civil",
-    "empresa": "CTE",
-    "cidade": "Brasília",
-    "pais": "Brasil",
-    "lat": -15.7939,
-    "lon": -47.8828,
-    "senioridade": null,
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai gerenciar obras do canteiro à entrega, controlando cronogramas, orçamentos, contratos, medições e qualidade, além de apresentar resultados e soluções ao cliente. A vaga é no CTE, consultoria com mais de 36 anos em gestão, tecnologia, sustentabilidade e inovação para a construção.",
-    "requisitos": [
-      "Formação em Engenharia Civil",
-      "Desejável experiência em gerenciamento de obras"
-    ],
-    "fonte": "gupy",
-    "url": "https://cte.gupy.io/job/eyJqb2JJZCI6MTI5NTUxODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2027-01-29",
-    "publicado": "2026-11-30",
-    "destaque": "Gerenciamento de prazos, custos e contratos de obras numa consultoria com 36 anos em gestão e inovação na construção.",
-    "selos": []
-  },
-  {
     "id": "v051",
     "cargo": "Principal Product Manager, Civil & Infrastructure",
     "empresa": "Procore",
@@ -666,36 +614,6 @@
     "publicado": "2026-11-30",
     "destaque": "Definir produtos digitais para obras de infraestrutura na Procore, plataforma líder mundial em gestão de construção.",
     "selos": [
-      "Inovação",
-      "Internacional"
-    ]
-  },
-  {
-    "id": "v052",
-    "cargo": "Engenheiro(a) de Aplicações Civil/Geo – Programa de Desenvolvimento Rotativo",
-    "empresa": "Trimble",
-    "cidade": "Westminster",
-    "pais": "Estados Unidos",
-    "lat": 39.8367,
-    "lon": -105.0372,
-    "senioridade": "Trainee",
-    "idioma": "Inglês",
-    "visto": null,
-    "resumo": "Durante dois anos, você passa por quatro rotações de seis meses em Suporte Técnico, Testes de Produto, Gestão de Produto e Engenharia de Vendas, testando em escritório e em campo soluções de posicionamento, modelagem e dados para construção e geoespacial. O programa tem mentoria contínua, salário de US$ 67,7 mil a US$ 93,2 mil por ano e benefícios completos, e é uma porta de entrada numa das principais empresas de tecnologia para a construção.",
-    "requisitos": [
-      "Bacharelado ou mestrado em Engenharia Civil, Geomática, Agrimensura, GIS, Gestão da Construção ou área relacionada",
-      "Ao menos um estágio ou até três anos de experiência em topografia, GIS, GPS ou soluções de posicionamento",
-      "Disposição para explorar fluxos de trabalho inovadores, como IA",
-      "Potencial de liderança e boa comunicação",
-      "Disponibilidade para viajar de 10% a 20% do tempo"
-    ],
-    "fonte": "workday:trimble",
-    "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Rotational---Applications-Engineer_R57668",
-    "prazo": "2026-12-03",
-    "publicado": "2026-11-30",
-    "destaque": "Quatro rotações por produto, testes e campo na Trimble, referência mundial em tecnologia para construção, com salário a partir de US$ 67 mil.",
-    "selos": [
-      "Trainee",
       "Inovação",
       "Internacional"
     ]
