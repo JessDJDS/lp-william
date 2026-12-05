@@ -852,5 +852,67 @@
         "Internacional"
       ]
     }
+  },
+  {
+    "removida_em": "2026-12-05",
+    "motivo": "inscrições encerradas em 2026-12-04",
+    "vaga": {
+      "id": "v020",
+      "cargo": "Estágio - Arquitetura e Urbanismo",
+      "empresa": "CTE",
+      "cidade": "São Paulo",
+      "pais": "Brasil",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "senioridade": "Estágio",
+      "idioma": "Inglês para leitura e escrita",
+      "visto": null,
+      "resumo": "Você vai analisar projetos de arquitetura e complementares, fazer levantamentos e cálculos para processos de certificação de edificações e usar ferramentas de IA, inclusive criando prompts, para otimizar as análises. É uma chance de começar a carreira em uma consultoria com mais de 35 anos de mercado em qualidade, sustentabilidade e inovação na construção.",
+      "destaque": "Análises para certificação de edificações usando IA e criação de prompts, numa consultoria com mais de 35 anos em sustentabilidade.",
+      "selos": [
+        "Inovação"
+      ],
+      "requisitos": [
+        "Cursando Arquitetura e Urbanismo",
+        "Leitura e interpretação de projetos técnicos",
+        "AutoCAD e Pacote Office, especialmente Excel",
+        "Familiaridade com ferramentas de Inteligência Artificial",
+        "Inglês para leitura e escrita"
+      ],
+      "fonte": "gupy",
+      "url": "https://cte.gupy.io/job/eyJqb2JJZCI6MTI2Nzg3MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-04",
+      "publicado": "2026-11-12"
+    }
+  },
+  {
+    "removida_em": "2026-12-05",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v021",
+      "cargo": "Engenheiro(a) ou Arquiteto(a) de Obras Jr.",
+      "empresa": "Método Grupo",
+      "cidade": "Recife",
+      "pais": "Brasil",
+      "lat": -8.0476,
+      "lon": -34.877,
+      "senioridade": "Júnior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai gerenciar uma obra em tempo integral no canteiro, fiscalizando a construtora, fazendo o planejamento e controle semanal com Lean Construction e acompanhando cronograma, custos, orçamentos e medições. É uma boa porta de entrada em gerenciamento de obras com visão integrada de prazo, custo e qualidade e com contato direto com o cliente.",
+      "destaque": "Gestão integral de uma obra no canteiro com Lean Construction e contato direto com o cliente; contratação PJ via CNPJ ME.",
+      "selos": [],
+      "requisitos": [
+        "Superior completo em Engenharia Civil ou Arquitetura e Urbanismo",
+        "CREA/CAU ativo",
+        "Conhecimento em pacote Office, Project e AutoCad",
+        "CNPJ enquadrado como Microempresa (ME) com situação regular",
+        "Disponibilidade para início imediato"
+      ],
+      "fonte": "gupy",
+      "url": "https://metodo.gupy.io/job/eyJqb2JJZCI6MTI3MTE5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-10",
+      "publicado": "2026-11-12"
+    }
   }
 ]
