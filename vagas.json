@@ -376,32 +376,6 @@
     ]
   },
   {
-    "id": "v040",
-    "cargo": "Engenheiro(a) de Planejamento Sênior",
-    "empresa": "Jirau Energia",
-    "cidade": "Porto Velho",
-    "pais": "Brasil",
-    "lat": -8.7612,
-    "lon": -63.9004,
-    "senioridade": "Sênior",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai elaborar cronogramas e calendários de manutenção, gerir grandes paradas, ordens de serviço, recursos e KPIs, e ajudar a montar o orçamento anual das áreas de Engenharia e Manutenção. É uma chance de liderar o planejamento numa usina hidrelétrica de grande porte, com interface entre equipes multidisciplinares.",
-    "requisitos": [
-      "Graduação em Engenharia Elétrica, Mecânica, Civil, de Produção ou áreas afins",
-      "CREA ativo",
-      "Excel intermediário, Power BI e MS Project",
-      "MBA em Projetos ou área afim ao PPCM (desejável)",
-      "Disponibilidade para residir em Nova Mutum Paraná - Porto Velho/RO"
-    ],
-    "fonte": "gupy",
-    "url": "https://jirauenergia.gupy.io/job/eyJqb2JJZCI6MTI2ODU3MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2026-12-05",
-    "publicado": "2026-11-16",
-    "destaque": "Planejamento de grandes paradas de manutenção na 4ª maior usina hidrelétrica do Brasil, com MS Project e Power BI.",
-    "selos": []
-  },
-  {
     "id": "v041",
     "cargo": "Construction Client Manager",
     "empresa": "Doxel",
