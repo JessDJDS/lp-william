@@ -151,7 +151,7 @@
     ],
     "fonte": "gupy",
     "url": "https://time-now.gupy.io/job/eyJqb2JJZCI6MTIwNzQyNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2026-12-12",
+    "prazo": "2027-01-12",
     "publicado": "2026-11-12"
   },
   {
@@ -568,87 +568,6 @@
     ]
   },
   {
-    "id": "v054",
-    "cargo": "Analista de Planejamento de Obras Sênior",
-    "empresa": "Nova Rota do Oeste",
-    "cidade": "Cuiabá",
-    "pais": "Brasil",
-    "lat": -15.601,
-    "lon": -56.0974,
-    "senioridade": "Sênior",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai liderar tecnicamente o planejamento executivo das obras de implantação e adequação de uma concessão rodoviária, com EAP, caminho crítico, diagramas tempo x caminho e controle físico-financeiro. A vaga também traz a implantação de Lean Construction e Last Planner System, a orientação de analistas e a interface regulatória com a ANTT.",
-    "requisitos": [
-      "Ensino superior completo em Engenharia Civil ou áreas correlatas",
-      "Domínio de MS Project para cronogramas e curvas de avanço",
-      "Conhecimento avançado de diagramas para obras lineares",
-      "Conhecimento de PMBOK e de exigências regulatórias de concessões rodoviárias",
-      "CNH categoria B e disponibilidade para viagens"
-    ],
-    "fonte": "gupy",
-    "url": "https://rotadooeste.gupy.io/job/eyJqb2JJZCI6MTI3MzUyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2026-12-15",
-    "publicado": "2026-12-07",
-    "destaque": "Lidera a implantação de Lean Construction e Last Planner numa concessão rodoviária, com interface direta com a ANTT.",
-    "selos": [
-      "★ Escolha do Will",
-      "Inovação"
-    ]
-  },
-  {
-    "id": "v055",
-    "cargo": "Engenheiro Civil",
-    "empresa": "CTE",
-    "cidade": "Brasília",
-    "pais": "Brasil",
-    "lat": -15.7939,
-    "lon": -47.8828,
-    "senioridade": null,
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai gerenciar obras do canteiro à entrega, controlando cronogramas, orçamentos, contratos, medições e qualidade, além de apresentar resultados e soluções ao cliente. A vaga é no CTE, consultoria com mais de 36 anos em gestão, tecnologia, sustentabilidade e inovação para a construção.",
-    "requisitos": [
-      "Formação em Engenharia Civil",
-      "Desejável experiência em gerenciamento de obras"
-    ],
-    "fonte": "gupy",
-    "url": "https://cte.gupy.io/job/eyJqb2JJZCI6MTI5NTUxODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2027-01-29",
-    "publicado": "2026-12-07",
-    "destaque": "Gerenciamento de prazos, custos e contratos de obras numa consultoria com 36 anos em gestão e inovação na construção.",
-    "selos": []
-  },
-  {
-    "id": "v056",
-    "cargo": "Coordenador(a) de Projetos - Engenharia Civil",
-    "empresa": "Otus Engenharia",
-    "cidade": "Remoto",
-    "pais": "Brasil",
-    "lat": null,
-    "lon": null,
-    "senioridade": "Pleno",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai coordenar projetos de média complexidade com autonomia, em dupla com um compatibilizador, conduzindo a compatibilização entre disciplinas, as reuniões com clientes e projetistas e a gestão de cronogramas e fases. A vaga é em home office, com metodologia BIM, bônus por desempenho e plano de carreira atrelado a avaliação.",
-    "requisitos": [
-      "Superior completo em Arquitetura, Engenharia Civil, técnico em edificações ou áreas correlatas",
-      "Entre 4 e 6 anos de experiência em projetos, com vivência em coordenação ou compatibilização",
-      "Solibri ou semelhantes (nível intermediário)",
-      "Gestão de cronogramas e repactuação de prazos",
-      "Conhecimento intermediário de Arquitetura, Estrutura, Elétrica, Hidrossanitário e Preventivo"
-    ],
-    "fonte": "gupy-empresa:otusengenharia",
-    "url": "https://otusengenharia.gupy.io/jobs/12880054?jobBoardSource=gupy_public_page",
-    "prazo": "2027-01-11",
-    "publicado": "2026-12-07",
-    "destaque": "Coordenação BIM multidisciplinar em home office, com uma semana presencial por trimestre em Florianópolis.",
-    "selos": [
-      "Inovação",
-      "Remoto"
-    ]
-  },
-  {
     "id": "v057",
     "cargo": "Especialista em Adoção Técnica de Civil 3D (francês)",
     "empresa": "Autodesk",
@@ -701,82 +620,6 @@
     "prazo": "2027-01-01",
     "publicado": "2026-12-07",
     "destaque": "Controle integrado de prazo, CAPEX e riscos de um grande projeto industrial na Paraíba, com reporte direto à diretoria.",
-    "selos": []
-  },
-  {
-    "id": "v059",
-    "cargo": "Engenheiro(a) ou Arquiteto(a) de Obras Júnior",
-    "empresa": "Método Grupo",
-    "cidade": "Recife",
-    "pais": "Brasil",
-    "lat": -8.0476,
-    "lon": -34.877,
-    "senioridade": "Júnior",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai gerenciar a obra em tempo integral no canteiro, fiscalizando a construtora, compatibilizando disciplinas e conduzindo o planejamento e controle semanal com conceitos de Lean Construction. É uma boa porta de entrada para quem quer atuar com gestão de prazo, custo e qualidade, com contato direto com o cliente em reuniões de status.",
-    "requisitos": [
-      "Superior completo em Engenharia Civil ou Arquitetura e Urbanismo",
-      "CREA/CAU ativo",
-      "Pacote Office, MS Project e AutoCAD",
-      "CNPJ enquadrado como Microempresa (ME) com situação regular",
-      "Disponibilidade para início imediato"
-    ],
-    "fonte": "gupy",
-    "url": "https://metodo.gupy.io/job/eyJqb2JJZCI6MTI3MTE5MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2026-12-10",
-    "publicado": "2026-12-07",
-    "destaque": "Gerenciamento de obra com planejamento semanal em Lean Construction e controle de custos, prazos e medições junto ao cliente.",
-    "selos": [
-      "Inovação"
-    ]
-  },
-  {
-    "id": "v060",
-    "cargo": "Estagiário de Orçamento",
-    "empresa": "Rottas Construtora e Incorporadora",
-    "cidade": "Curitiba",
-    "pais": "Brasil",
-    "lat": -25.4284,
-    "lon": -49.2733,
-    "senioridade": "Estágio",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai apoiar a elaboração de orçamentos, levantamentos quantitativos, cotações e estudos de viabilidade de empreendimentos, além de acompanhar indicadores como o INCC. É uma boa porta de entrada para a engenharia de custos, com contato com as áreas de Incorporação, Novos Negócios, Projetos, Suprimentos e Obras.",
-    "requisitos": [
-      "Cursando Engenharia Civil",
-      "Disponibilidade para estagiar no centro de Curitiba/PR",
-      "Disponibilidade para 6 horas diárias (8h30 às 15h30)"
-    ],
-    "fonte": "gupy-empresa:rottas",
-    "url": "https://rottas.gupy.io/jobs/12557731?jobBoardSource=gupy_public_page",
-    "prazo": "2026-12-31",
-    "publicado": "2026-12-07",
-    "destaque": "Orçamento e estudos de viabilidade de empreendimentos, com plano de saúde, PLR e programa de desenvolvimento para estagiários.",
-    "selos": []
-  },
-  {
-    "id": "v061",
-    "cargo": "Estágio em Engenharia Civil, Produção ou Arquitetura",
-    "empresa": "MRV&CO",
-    "cidade": "Olinda",
-    "pais": "Brasil",
-    "lat": -8.0089,
-    "lon": -34.8553,
-    "senioridade": "Estágio",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "A pessoa estagiária acompanha frentes de serviço no canteiro, faz levantamento de quantidades, leitura de projetos e relatórios, e apoia o controle de qualidade ao lado do engenheiro responsável. Vale pela vivência prática de gestão e controle de obras em uma das maiores construtoras da América Latina, com capacitações personalizadas e programa de aceleração de carreira.",
-    "requisitos": [
-      "Cursando Engenharia Civil, Arquitetura, Engenharia de Produção Civil ou Engenharia de Produção",
-      "Conhecimento de Pacote Office",
-      "Disponibilidade para atuar 4h ou 6h diárias"
-    ],
-    "fonte": "gupy-empresa:programadeestagiomrveco",
-    "url": "https://programadeestagiomrveco.gupy.io/jobs/12896816?jobBoardSource=gupy_public_page",
-    "prazo": "2027-01-15",
-    "publicado": "2026-12-07",
-    "destaque": "Programa estruturado com bolsa de até R$ 1.700, jornada de 4h ou 6h e aceleração de carreira em uma das maiores construtoras da América Latina.",
     "selos": []
   },
   {
