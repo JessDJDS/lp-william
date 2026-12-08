@@ -105,30 +105,6 @@
     "publicado": "2026-11-12"
   },
   {
-    "id": "v015",
-    "cargo": "Analista de Planejamento de Obras Jr.",
-    "empresa": "BRN Construtora",
-    "cidade": "Matão",
-    "pais": "Brasil",
-    "lat": -21.6033,
-    "lon": -48.3658,
-    "senioridade": "Júnior",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Você vai montar e replanejar cronogramas, acompanhar a produção semanal e mensal na plataforma Prevision, controlar sobreconsumos pela curva ABC e auditar contratos e aditivos. É uma boa porta de entrada em planejamento e controle de custos numa construtora em crescimento e certificada GPTW, aberta a quem ainda está na graduação.",
-    "destaque": "Aberta a quem ainda está na graduação, com controle de produção na plataforma Prevision e auditoria de contratos e aditivos.",
-    "selos": [],
-    "requisitos": [
-      "Ensino superior cursando em Engenharia Civil",
-      "Conhecimento em Pacote Office",
-      "Desejável experiência na área"
-    ],
-    "fonte": "gupy",
-    "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTI2OTk3OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "prazo": "2026-12-07",
-    "publicado": "2026-11-12"
-  },
-  {
     "id": "v018",
     "cargo": "Pessoa Engenheira de Planejamento",
     "empresa": "Timenow",
@@ -403,32 +379,6 @@
       "Inovação",
       "Internacional"
     ]
-  },
-  {
-    "id": "v045",
-    "cargo": "Vaga de estágio em Engenharia Civil - Engenharia a Montante",
-    "empresa": "OR",
-    "cidade": "Salvador",
-    "pais": "Brasil",
-    "lat": -12.9714,
-    "lon": -38.5014,
-    "senioridade": "Estágio",
-    "idioma": "Português",
-    "visto": null,
-    "resumo": "Estágio na área de Engenharia a Montante da OR em Salvador, participando do planejamento e da orçamentação de empreendimentos, de análises financeiras de soluções construtivas, da compatibilização de projetos e da equalização de propostas e contratos. É uma boa porta de entrada para a fase de pré-obra e a gestão de custos, com contato direto com projetos complementares e processos de licenciamento.",
-    "requisitos": [
-      "Cursando Engenharia Civil",
-      "Disponibilidade mínima de 1 ano e 6 meses",
-      "Pacote Office intermediário",
-      "AutoCAD básico",
-      "Revit básico (desejável)"
-    ],
-    "fonte": "gupy-empresa:or",
-    "url": "https://or.gupy.io/jobs/12433565?jobBoardSource=gupy_public_page",
-    "prazo": "2026-12-07",
-    "publicado": "2026-11-24",
-    "selos": [],
-    "destaque": "Atuação na fase de concepção do empreendimento: orçamento, compatibilização, análise financeira e contratos, antes da obra começar."
   },
   {
     "id": "v046",
