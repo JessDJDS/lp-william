@@ -1216,5 +1216,37 @@
       "prazo": "2027-01-01",
       "publicado": "2026-11-12"
     }
+  },
+  {
+    "removida_em": "2026-12-11",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v024",
+      "cargo": "Engenheiro(a) ou Arquiteto(a) de Obras Jr. (Temporário)",
+      "empresa": "Método Grupo",
+      "cidade": "Porto Seguro",
+      "pais": "Brasil",
+      "lat": -16.4497,
+      "lon": -39.0647,
+      "senioridade": "Júnior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai gerenciar em tempo integral, no canteiro, uma obra em Porto Seguro, fiscalizando a construtora e fazendo o planejamento e o controle semanal com Lean Construction, além de acompanhar cronograma, custos, orçamentos e medições. É uma boa chance para quem está no início da carreira ganhar experiência prática em planejamento e gestão integrada de obra, com contato direto com o cliente.",
+      "destaque": "Contrato temporário de cerca de 116 dias em Porto Seguro, gerindo a obra no canteiro com Lean Construction e controle semanal.",
+      "selos": [
+        "Inovação"
+      ],
+      "requisitos": [
+        "Superior completo em Engenharia Civil ou Arquitetura e Urbanismo",
+        "CREA/CAU ativo",
+        "Conhecimento em pacote Office, Project e AutoCad",
+        "CNPJ enquadrado como Microempresa (ME) com situação regular",
+        "Disponibilidade para início imediato em contrato temporário de cerca de 116 dias"
+      ],
+      "fonte": "gupy",
+      "url": "https://metodo.gupy.io/job/eyJqb2JJZCI6MTI3NTAxODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-18",
+      "publicado": "2026-11-12"
+    }
   }
 ]
