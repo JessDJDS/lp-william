@@ -265,36 +265,6 @@
     "selos": []
   },
   {
-    "id": "v038",
-    "cargo": "Consultor Dedicado - Engenheiro Civil",
-    "empresa": "Trimble",
-    "cidade": "Remoto",
-    "pais": "Estados Unidos",
-    "lat": null,
-    "lon": null,
-    "senioridade": "Pleno",
-    "idioma": "Inglês fluente",
-    "visto": null,
-    "resumo": "Você será o parceiro técnico dedicado do Departamento de Transportes de Nevada, configurando e validando o software de gestão de ativos de infraestrutura da Trimble para manutenção de pavimentos e redes viárias. É uma porta de entrada para unir engenharia civil, dados e software numa líder global de tecnologia para construção, com salário de US$ 63,9 mil a 87,9 mil por ano e trabalho remoto.",
-    "requisitos": [
-      "Graduação em Engenharia Civil, Ciência da Computação ou área técnica correlata",
-      "Pelo menos 2 anos de experiência com infraestrutura rodoviária, operações de DOT ou sistemas de gerência de pavimentos",
-      "Capacidade de ler e revisar código SQL, JavaScript ou Groovy",
-      "Experiência com testes de aceitação, regressão e validação de releases",
-      "Disponibilidade para viagens de até 10%"
-    ],
-    "fonte": "workday:trimble",
-    "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---Remote-NV/Dedicated-Consultant---Civil-Engineer_R58288-1",
-    "prazo": "2026-12-11",
-    "publicado": "2026-11-16",
-    "destaque": "Engenharia civil e software juntos: gestão digital de ativos rodoviários de um DOT americano, numa líder global de construtech.",
-    "selos": [
-      "Inovação",
-      "Internacional",
-      "Remoto"
-    ]
-  },
-  {
     "id": "v041",
     "cargo": "Construction Client Manager",
     "empresa": "Doxel",
