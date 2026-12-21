@@ -1524,5 +1524,276 @@
       "prazo": "2027-02-05",
       "publicado": "2026-11-12"
     }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v003",
+      "cargo": "Analista de Engenharia I - Planejamento e Orçamento de Obras",
+      "empresa": "Cidade Center Norte",
+      "cidade": "São Paulo",
+      "pais": "Brasil",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "senioridade": "Júnior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Responsável por apoiar a Coordenação de Engenharia no planejamento, orçamento e controle de custos de obras.",
+      "destaque": "Une planejamento, orçamento e controle de custos numa só função e aceita quem ainda está cursando a graduação.",
+      "selos": [],
+      "requisitos": [
+        "Formação superior completa ou cursando em Engenharia Civil, Arquitetura ou áreas correlatas",
+        "Necessário possuir conhecimento em planejamento e controle físico-financeiro de obras",
+        "Necessário possuir conhecimento em orçamento de obras e composição de custos",
+        "Necessário possuir conhecimento em Excel, Autocad"
+      ],
+      "fonte": "gupy",
+      "url": "https://cidadecenternorte.gupy.io/job/eyJqb2JJZCI6MTIzMjA5MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-31",
+      "publicado": "2026-09-24"
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "inscrições encerradas em 2026-12-20",
+    "vaga": {
+      "id": "v025",
+      "cargo": "Orçamentista",
+      "empresa": "Empresa confidencial",
+      "cidade": "Fortaleza",
+      "pais": "Brasil",
+      "lat": -3.7319,
+      "lon": -38.5267,
+      "senioridade": null,
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai elaborar e revisar orçamentos técnico-comerciais de obras industriais, com levantamento de quantitativos, composições de custos unitários, BDI, curva ABC e cronogramas físico-financeiros, além de acompanhar o realizado contra o orçado. É uma boa vaga para quem quer se aprofundar em engenharia de custos e apoiar decisões estratégicas em projetos industriais de grande porte.",
+      "destaque": "Engenharia de custos de obras industriais de grande porte, com BDI, curva ABC e acompanhamento do realizado contra o orçado.",
+      "selos": [],
+      "requisitos": [
+        "Formação técnica ou superior em Engenharia Civil, Edificações, Mecânica, Produção ou áreas correlatas",
+        "Leitura e interpretação de projetos técnicos",
+        "Conhecimento de normas técnicas (ABNT, NRs, NBRs)",
+        "Noções de tributos sobre obras e formação de preço com BDI",
+        "Composições de custos e curvas de produtividade"
+      ],
+      "fonte": "gupy",
+      "url": "https://vagasdiversas.gupy.io/job/eyJqb2JJZCI6MTI4ODA3MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-20",
+      "publicado": "2026-11-12"
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v063",
+      "cargo": "Analista de Processos Lean Construction",
+      "empresa": "Cyrela",
+      "cidade": "São Paulo",
+      "pais": "Brasil",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "senioridade": null,
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai conduzir projetos de implementação de Lean Construction nas obras e áreas de apoio, além de workshops, rituais de acompanhamento e treinamentos de melhoria contínua. É uma chance de atuar como multiplicador de Lean numa incorporadora com mais de 60 anos de história, entre o escritório na Av. Paulista e visitas semanais às obras.",
+      "requisitos": [
+        "Superior completo em Engenharia Civil ou Engenharia de Produção",
+        "Conhecimento em Lean Construction e métodos de gestão",
+        "Noções de gerenciamento de projetos",
+        "Domínio do pacote Office, especialmente Excel e PowerPoint",
+        "Disponibilidade para atuar em diferentes locais em SP"
+      ],
+      "fonte": "gupy",
+      "url": "https://cyrela.gupy.io/job/eyJqb2JJZCI6MTI4NjA1ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2027-01-01",
+      "publicado": "2026-12-21",
+      "destaque": "Implantação de Lean Construction nas obras de uma das maiores incorporadoras do país, com PLR e visitas semanais aos canteiros.",
+      "selos": [
+        "★ Escolha do Will",
+        "Inovação"
+      ]
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v064",
+      "cargo": "Engenheiro Civil",
+      "empresa": "CTE",
+      "cidade": "Brasília",
+      "pais": "Brasil",
+      "lat": -15.7939,
+      "lon": -47.8828,
+      "senioridade": null,
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai gerenciar obras do canteiro à entrega, controlando cronogramas, orçamentos, contratos, medições e qualidade, além de apresentar resultados e soluções ao cliente. A vaga é no CTE, consultoria com mais de 36 anos em gestão, tecnologia, sustentabilidade e inovação para a construção.",
+      "requisitos": [
+        "Formação em Engenharia Civil",
+        "Desejável experiência em gerenciamento de obras"
+      ],
+      "fonte": "gupy",
+      "url": "https://cte.gupy.io/job/eyJqb2JJZCI6MTI5NTUxODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2027-01-29",
+      "publicado": "2026-12-21",
+      "destaque": "Gerenciamento de prazos, custos e contratos de obras numa consultoria com 36 anos em gestão e inovação na construção.",
+      "selos": []
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v065",
+      "cargo": "Coordenador(a) de Projetos - Engenharia Civil",
+      "empresa": "Otus Engenharia",
+      "cidade": "Remoto",
+      "pais": "Brasil",
+      "lat": null,
+      "lon": null,
+      "senioridade": "Pleno",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai coordenar projetos de média complexidade com autonomia, em dupla com um compatibilizador, conduzindo a compatibilização entre disciplinas, as reuniões com clientes e projetistas e a gestão de cronogramas e fases. A vaga é em home office, com metodologia BIM, bônus por desempenho e plano de carreira atrelado a avaliação.",
+      "requisitos": [
+        "Superior completo em Arquitetura, Engenharia Civil, técnico em edificações ou áreas correlatas",
+        "Entre 4 e 6 anos de experiência em projetos, com vivência em coordenação ou compatibilização",
+        "Solibri ou semelhantes (nível intermediário)",
+        "Gestão de cronogramas e repactuação de prazos",
+        "Conhecimento intermediário de Arquitetura, Estrutura, Elétrica, Hidrossanitário e Preventivo"
+      ],
+      "fonte": "gupy-empresa:otusengenharia",
+      "url": "https://otusengenharia.gupy.io/jobs/12880054?jobBoardSource=gupy_public_page",
+      "prazo": "2027-01-11",
+      "publicado": "2026-12-21",
+      "destaque": "Coordenação BIM multidisciplinar em home office, com uma semana presencial por trimestre em Florianópolis.",
+      "selos": [
+        "Inovação",
+        "Remoto"
+      ]
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v066",
+      "cargo": "Analista de Engenharia Júnior - Orçamentos",
+      "empresa": "Construtora Tenda",
+      "cidade": "São Paulo",
+      "pais": "Brasil",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "senioridade": "Júnior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai elaborar orçamentos completos, composições de preços unitários e estudos de custo que embasam a decisão de compra de terrenos da companhia, interagindo com projetistas e áreas internas. É uma porta de entrada sólida em engenharia de custos numa das principais construtoras do país, com regime híbrido e pacote de benefícios robusto.",
+      "requisitos": [
+        "Superior completo em Engenharia Civil ou Arquitetura e Urbanismo",
+        "Experiência em orçamentos de obras residenciais",
+        "Conhecimento em composição de preços unitários",
+        "Bons conhecimentos em Excel e AutoCAD",
+        "BIM e SAP como diferenciais"
+      ],
+      "fonte": "gupy",
+      "url": "https://tenda.gupy.io/job/eyJqb2JJZCI6MTI2NTc1MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2027-02-05",
+      "publicado": "2026-12-21",
+      "destaque": "Orçamentos que embasam a compra de terrenos numa construtora de capital aberto líder em habitação econômica.",
+      "selos": []
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v067",
+      "cargo": "Analista de Orçamentos e Propostas Júnior",
+      "empresa": "Método Grupo",
+      "cidade": "Remoto",
+      "pais": "Brasil",
+      "lat": null,
+      "lon": null,
+      "senioridade": "Júnior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai elaborar propostas técnicas e comerciais para concorrências, fazer levantamento de quantitativos e analisar criticamente projetos para apoiar orçamentos de obras. A vaga é remota, afirmativa para PcD, e usa Revit para extrair e validar quantitativos, combinando engenharia de custos e BIM.",
+      "requisitos": [
+        "Formação em Engenharia Civil, Arquitetura ou áreas correlatas",
+        "Experiência em levantamento de quantitativos e orçamentos de obras",
+        "Leitura e interpretação de projetos de arquitetura e complementares",
+        "Conhecimento em Revit para levantamento de quantitativos",
+        "Vaga afirmativa para pessoas com deficiência (PcD)"
+      ],
+      "fonte": "gupy",
+      "url": "https://metodo.gupy.io/job/eyJqb2JJZCI6MTI5Mzg4MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-31",
+      "publicado": "2026-12-21",
+      "destaque": "Orçamento de obras com extração de quantitativos em Revit, em vaga remota afirmativa para PcD.",
+      "selos": [
+        "Inovação",
+        "Remoto"
+      ]
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v068",
+      "cargo": "Estagiário de Orçamento",
+      "empresa": "Rottas Construtora e Incorporadora",
+      "cidade": "Curitiba",
+      "pais": "Brasil",
+      "lat": -25.4284,
+      "lon": -49.2733,
+      "senioridade": "Estágio",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai apoiar a elaboração de orçamentos, levantamentos quantitativos, cotações e estudos de viabilidade de empreendimentos, além de acompanhar indicadores como o INCC. É uma boa porta de entrada para a engenharia de custos, com contato com as áreas de Incorporação, Novos Negócios, Projetos, Suprimentos e Obras.",
+      "requisitos": [
+        "Cursando Engenharia Civil",
+        "Disponibilidade para estagiar no centro de Curitiba/PR",
+        "Disponibilidade para 6 horas diárias (8h30 às 15h30)"
+      ],
+      "fonte": "gupy-empresa:rottas",
+      "url": "https://rottas.gupy.io/jobs/12557731?jobBoardSource=gupy_public_page",
+      "prazo": "2026-12-31",
+      "publicado": "2026-12-21",
+      "destaque": "Orçamento e estudos de viabilidade de empreendimentos, com plano de saúde, PLR e programa de desenvolvimento para estagiários.",
+      "selos": []
+    }
+  },
+  {
+    "removida_em": "2026-12-21",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v069",
+      "cargo": "Estágio em Engenharia Civil, Produção ou Arquitetura",
+      "empresa": "MRV&CO",
+      "cidade": "Olinda",
+      "pais": "Brasil",
+      "lat": -8.0089,
+      "lon": -34.8553,
+      "senioridade": "Estágio",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "A pessoa estagiária acompanha frentes de serviço no canteiro, faz levantamento de quantidades, leitura de projetos e relatórios, e apoia o controle de qualidade ao lado do engenheiro responsável. Vale pela vivência prática de gestão e controle de obras em uma das maiores construtoras da América Latina, com capacitações personalizadas e programa de aceleração de carreira.",
+      "requisitos": [
+        "Cursando Engenharia Civil, Arquitetura, Engenharia de Produção Civil ou Engenharia de Produção",
+        "Conhecimento de Pacote Office",
+        "Disponibilidade para atuar 4h ou 6h diárias"
+      ],
+      "fonte": "gupy-empresa:programadeestagiomrveco",
+      "url": "https://programadeestagiomrveco.gupy.io/jobs/12896816?jobBoardSource=gupy_public_page",
+      "prazo": "2027-01-15",
+      "publicado": "2026-12-21",
+      "destaque": "Programa estruturado com bolsa de até R$ 1.700, jornada de 4h ou 6h e aceleração de carreira em uma das maiores construtoras da América Latina.",
+      "selos": []
+    }
   }
 ]
