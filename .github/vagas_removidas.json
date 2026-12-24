@@ -1795,5 +1795,38 @@
       "destaque": "Programa estruturado com bolsa de até R$ 1.700, jornada de 4h ou 6h e aceleração de carreira em uma das maiores construtoras da América Latina.",
       "selos": []
     }
+  },
+  {
+    "removida_em": "2026-12-24",
+    "motivo": "prazo vencido em 2026-12-23",
+    "vaga": {
+      "id": "v062",
+      "cargo": "Especialista em Treinamento Técnico - Construção Civil",
+      "empresa": "Trimble",
+      "cidade": "Westminster",
+      "pais": "Estados Unidos",
+      "lat": 39.8367,
+      "lon": -105.0372,
+      "senioridade": null,
+      "idioma": "Inglês",
+      "visto": null,
+      "resumo": "A pessoa vai treinar construtoras de obras pesadas no uso do B2W Software e da plataforma Trimble ONE, criando currículos, vídeos e sessões presenciais e virtuais com apoio de ferramentas de IA. Vale a pena pela atuação direta na digitalização de obras de infraestrutura nos EUA e no Canadá, com influência no desenvolvimento do produto e faixa salarial divulgada de US$ 58.300 a US$ 80.100.",
+      "requisitos": [
+        "2+ anos de experiência em treinamento técnico ou de software",
+        "Capacidade de traduzir informação técnica complexa para públicos da construção",
+        "Habilidade com aulas virtuais individuais e apresentações em grupo",
+        "Passaporte e carteira de motorista válidos",
+        "Disponibilidade para viagens de até 25% (EUA e Canadá)"
+      ],
+      "fonte": "workday:trimble",
+      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Technical-Training-Professional_R51827",
+      "prazo": "2026-12-23",
+      "publicado": "2026-12-07",
+      "destaque": "Leve software e IA a construtoras de infraestrutura dos EUA e do Canadá, com voz no desenvolvimento dos produtos da Trimble.",
+      "selos": [
+        "Inovação",
+        "Internacional"
+      ]
+    }
   }
 ]
