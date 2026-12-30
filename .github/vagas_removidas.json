@@ -2070,5 +2070,35 @@
       "destaque": "Programa estruturado com bolsa de até R$ 1.700, jornada de 4h ou 6h e aceleração de carreira em uma das maiores construtoras da América Latina.",
       "selos": []
     }
+  },
+  {
+    "removida_em": "2026-12-30",
+    "motivo": "fechada na Gupy (candidaturas encerradas)",
+    "vaga": {
+      "id": "v018",
+      "cargo": "Pessoa Engenheira de Planejamento",
+      "empresa": "Timenow",
+      "cidade": "Juruti",
+      "pais": "Brasil",
+      "lat": -2.1522,
+      "lon": -56.0922,
+      "senioridade": null,
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "Você vai planejar e controlar projetos de investimento em mineração em Juruti (PA), cuidando do Master Plan, dos riscos, do Total Cost Investment e dos relatórios para os times regional e global. É uma boa oportunidade para trabalhar com gestão de portfólio e metodologias de projetos em uma consultoria de engenharia de referência nacional.",
+      "destaque": "Projetos de investimento em mineração com Total Cost Investment e reporte a times regional e global, presencial em Juruti (PA).",
+      "selos": [],
+      "requisitos": [
+        "Ensino superior em Engenharia Civil, de Produção ou áreas correlatas",
+        "Primavera P6 avançado",
+        "MS Project avançado",
+        "Experiência em gestão de portfólio de mineração",
+        "Disponibilidade para trabalho presencial em Juruti/PA"
+      ],
+      "fonte": "gupy",
+      "url": "https://time-now.gupy.io/job/eyJqb2JJZCI6MTIwNzQyNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2027-01-12",
+      "publicado": "2026-11-12"
+    }
   }
 ]
