@@ -2100,5 +2100,38 @@
       "prazo": "2027-01-12",
       "publicado": "2026-11-12"
     }
+  },
+  {
+    "removida_em": "2027-01-01",
+    "motivo": "inscrições encerradas em 2026-12-31",
+    "vaga": {
+      "id": "v046",
+      "cargo": "Coordenador(a) de Engenharia de Planejamento de Obras Rodoviárias",
+      "empresa": "Motiva",
+      "cidade": "Campo Grande",
+      "pais": "Brasil",
+      "lat": -20.4697,
+      "lon": -54.6201,
+      "senioridade": "Sênior",
+      "idioma": "Português",
+      "visto": null,
+      "resumo": "A pessoa vai coordenar o planejamento das obras rodoviárias das concessões da Motiva e de novos negócios, cuidando de cronogramas, recursos, planos de recuperação de prazo, pleitos e da integração entre planejamento e orçamento. É uma chance de liderar uma equipe e padronizar processos com BIM, Lean Construction e Last Planner System numa empresa de mobilidade presente em 13 estados.",
+      "requisitos": [
+        "Graduação em Engenharia Civil, de Produção ou Elétrica",
+        "Experiência com planejamento de obras de rodovias",
+        "Conhecimento em BIM, Lean Construction e Last Planner System",
+        "Especialização em Gestão de Projetos",
+        "Especialização em Gestão de Custos"
+      ],
+      "fonte": "gupy",
+      "url": "https://motivaengenharia.gupy.io/job/eyJqb2JJZCI6MTI3OTY0OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "prazo": "2026-12-31",
+      "publicado": "2026-11-30",
+      "destaque": "Coordenar o planejamento de obras rodoviárias com BIM e Last Planner System numa concessionária presente em 13 estados.",
+      "selos": [
+        "★ Escolha do Will",
+        "Inovação"
+      ]
+    }
   }
 ]
